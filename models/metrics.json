@@ -1,0 +1,309 @@
+{
+  "dataset": {
+    "rows": 20640,
+    "features": 8,
+    "target_unit_usd": 100000,
+    "capped_rows": 992
+  },
+  "split": {
+    "n_train": 16512,
+    "n_test": 4128
+  },
+  "caps": {
+    "AveRooms": [
+      2.577290623701987,
+      10.358911248710005
+    ],
+    "AveBedrms": [
+      0.8727272727272727,
+      2.1405567025060153
+    ],
+    "AveOccup": [
+      1.5406285757302018,
+      5.411506619559726
+    ],
+    "Population": [
+      92.11000000000001,
+      5673.449999999997
+    ]
+  },
+  "features": [
+    "MedInc",
+    "HouseAge",
+    "AveRooms",
+    "AveBedrms",
+    "Population",
+    "AveOccup",
+    "Latitude",
+    "Longitude",
+    "RoomsPerPerson",
+    "BedroomRatio",
+    "Households",
+    "MinCityDist_km"
+  ],
+  "regression": {
+    "best_model": "Hist Gradient Boosting",
+    "cv": [
+      {
+        "Model": "Hist Gradient Boosting",
+        "CV RMSE (mean)": 0.460382690914143,
+        "CV RMSE (std)": 0.01012057442582787,
+        "CV RMSE (USD)": 46038.2690914143
+      },
+      {
+        "Model": "Random Forest",
+        "CV RMSE (mean)": 0.5053319095791184,
+        "CV RMSE (std)": 0.014486700417338402,
+        "CV RMSE (USD)": 50533.190957911844
+      },
+      {
+        "Model": "KNN (k=8)",
+        "CV RMSE (mean)": 0.5928482937116284,
+        "CV RMSE (std)": 0.019046108502091624,
+        "CV RMSE (USD)": 59284.829371162836
+      },
+      {
+        "Model": "Ridge (alpha=1)",
+        "CV RMSE (mean)": 0.6503329665601927,
+        "CV RMSE (std)": 0.01171244204970136,
+        "CV RMSE (USD)": 65033.296656019265
+      },
+      {
+        "Model": "Linear Regression",
+        "CV RMSE (mean)": 0.6503335366459426,
+        "CV RMSE (std)": 0.011707118073578668,
+        "CV RMSE (USD)": 65033.353664594266
+      },
+      {
+        "Model": "Decision Tree",
+        "CV RMSE (mean)": 0.6587727077097194,
+        "CV RMSE (std)": 0.028245491794605053,
+        "CV RMSE (USD)": 65877.27077097194
+      },
+      {
+        "Model": "Baseline (mean)",
+        "CV RMSE (mean)": 1.1533583797546396,
+        "CV RMSE (std)": 0.016944414429870686,
+        "CV RMSE (USD)": 115335.83797546396
+      }
+    ],
+    "test": [
+      {
+        "Model": "Hist Gradient Boosting",
+        "MAE": 0.29563955911322337,
+        "RMSE": 0.44368807289445594,
+        "R2": 0.8527044678916211,
+        "MAE (USD)": 29563.955911322337,
+        "RMSE (USD)": 44368.80728944559
+      },
+      {
+        "Model": "Random Forest",
+        "MAE": 0.3215379305555555,
+        "RMSE": 0.49042843307903294,
+        "R2": 0.8200361204340799,
+        "MAE (USD)": 32153.79305555555,
+        "RMSE (USD)": 49042.84330790329
+      },
+      {
+        "Model": "KNN (k=8)",
+        "MAE": 0.3995646096951057,
+        "RMSE": 0.5827191426132227,
+        "R2": 0.74593044009003,
+        "MAE (USD)": 39956.46096951057,
+        "RMSE (USD)": 58271.914261322265
+      },
+      {
+        "Model": "Decision Tree",
+        "MAE": 0.42411305125645304,
+        "RMSE": 0.6430110119781951,
+        "R2": 0.6906352080296362,
+        "MAE (USD)": 42411.3051256453,
+        "RMSE (USD)": 64301.10119781951
+      },
+      {
+        "Model": "Ridge (alpha=1)",
+        "MAE": 0.4776099446911417,
+        "RMSE": 0.6600071580395765,
+        "R2": 0.6740647317430213,
+        "MAE (USD)": 47760.99446911417,
+        "RMSE (USD)": 66000.71580395766
+      },
+      {
+        "Model": "Linear Regression",
+        "MAE": 0.4776161864403753,
+        "RMSE": 0.6600156307373004,
+        "R2": 0.6740563634436862,
+        "MAE (USD)": 47761.61864403753,
+        "RMSE (USD)": 66001.56307373004
+      },
+      {
+        "Model": "Baseline (mean)",
+        "MAE": 0.9118114544108865,
+        "RMSE": 1.1560703870423301,
+        "R2": -6.029752382286091e-06,
+        "MAE (USD)": 91181.14544108865,
+        "RMSE (USD)": 115607.03870423301
+      }
+    ],
+    "best_metrics": {
+      "MAE": 0.29563955911322337,
+      "RMSE": 0.44368807289445594,
+      "R2": 0.8527044678916211,
+      "MAE_usd": 29563.955911322337
+    }
+  },
+  "classification": {
+    "threshold": 1.7965,
+    "best_model": "Hist Gradient Boosting",
+    "results": [
+      {
+        "Model": "Hist Gradient Boosting",
+        "Accuracy": 0.908187984496124,
+        "Precision": 0.9101941747572816,
+        "Recall": 0.9062348960850652,
+        "F1": 0.9082102203923468,
+        "ROC-AUC": 0.9692972253279346
+      },
+      {
+        "Model": "Random Forest",
+        "Accuracy": 0.8955910852713178,
+        "Precision": 0.8960348162475822,
+        "Recall": 0.8956017399710005,
+        "F1": 0.8958182257674644,
+        "ROC-AUC": 0.9604303543297754
+      },
+      {
+        "Model": "KNN (k=15)",
+        "Accuracy": 0.8478682170542635,
+        "Precision": 0.8429319371727748,
+        "Recall": 0.8559690671822137,
+        "F1": 0.8494004796163069,
+        "ROC-AUC": 0.9285916830963616
+      },
+      {
+        "Model": "Decision Tree",
+        "Accuracy": 0.8493217054263565,
+        "Precision": 0.8527547537786445,
+        "Recall": 0.8453359110681489,
+        "F1": 0.8490291262135923,
+        "ROC-AUC": 0.9105261391183387
+      },
+      {
+        "Model": "Logistic Regression",
+        "Accuracy": 0.844234496124031,
+        "Precision": 0.837594696969697,
+        "Recall": 0.8550024166263895,
+        "F1": 0.8462090408993064,
+        "ROC-AUC": 0.9275648222764362
+      }
+    ],
+    "confusion": [
+      [
+        1874,
+        185
+      ],
+      [
+        194,
+        1875
+      ]
+    ]
+  },
+  "clustering": {
+    "k": 5,
+    "silhouette": 0.20340552840408713,
+    "by_k": [
+      {
+        "k": 2,
+        "Inertia": 165237.23696465165,
+        "Silhouette": 0.1677998362394372
+      },
+      {
+        "k": 3,
+        "Inertia": 144432.89818922817,
+        "Silhouette": 0.18686913403857366
+      },
+      {
+        "k": 4,
+        "Inertia": 128896.53577934463,
+        "Silhouette": 0.19705973215937597
+      },
+      {
+        "k": 5,
+        "Inertia": 113823.30981245596,
+        "Silhouette": 0.20340552840408713
+      },
+      {
+        "k": 6,
+        "Inertia": 104606.88537282887,
+        "Silhouette": 0.18464373634044892
+      },
+      {
+        "k": 7,
+        "Inertia": 97757.35847739136,
+        "Silhouette": 0.18565037841976628
+      },
+      {
+        "k": 8,
+        "Inertia": 92393.8455209687,
+        "Silhouette": 0.17268363974307369
+      }
+    ],
+    "profiles": [
+      {
+        "Cluster": 4,
+        "n_blocks": 4404,
+        "mean_price": 2.7472301158038146,
+        "mean_income": 5.360249000908265,
+        "mean_age": 27.764078110808356,
+        "mean_rooms": 6.089793157362686,
+        "mean_occup": 2.77495362162263,
+        "mean_city_dist": 46.28806109097584,
+        "mean_price_usd": 274723.0
+      },
+      {
+        "Cluster": 2,
+        "n_blocks": 1483,
+        "mean_price": 2.085690047201618,
+        "mean_income": 4.034682400539447,
+        "mean_age": 16.70600134861767,
+        "mean_rooms": 5.298593227650774,
+        "mean_occup": 2.851125377328831,
+        "mean_city_dist": 56.18861036543447,
+        "mean_price_usd": 208569.0
+      },
+      {
+        "Cluster": 0,
+        "n_blocks": 5819,
+        "mean_price": 1.9433008128544422,
+        "mean_income": 3.688255009451796,
+        "mean_age": 30.11737411926448,
+        "mean_rooms": 5.420494537229304,
+        "mean_occup": 2.691252406154629,
+        "mean_city_dist": 69.43210299710684,
+        "mean_price_usd": 194330.0
+      },
+      {
+        "Cluster": 3,
+        "n_blocks": 386,
+        "mean_price": 1.6468060621761658,
+        "mean_income": 3.3849663212435233,
+        "mean_age": 19.6580310880829,
+        "mean_rooms": 8.925712642001796,
+        "mean_occup": 2.5065062227240875,
+        "mean_city_dist": 132.05864465681145,
+        "mean_price_usd": 164681.0
+      },
+      {
+        "Cluster": 1,
+        "n_blocks": 4420,
+        "mean_price": 1.5862089004524886,
+        "mean_income": 2.5942971266968327,
+        "mean_age": 32.44502262443439,
+        "mean_rooms": 4.167322519602381,
+        "mean_occup": 3.417851852141509,
+        "mean_city_dist": 36.02441625862826,
+        "mean_price_usd": 158621.0
+      }
+    ]
+  }
+}
